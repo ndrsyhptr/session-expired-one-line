@@ -1,1 +1,1 @@
-print("Session expired. For your convenience, your unsaved work has been moved to a better place: the past.")
+print("Session expired. Please log in again. Your unsaved work now lives in the Past, where regret autosaves and Ctrl+Z is a rumor.")
