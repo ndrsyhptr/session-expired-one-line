@@ -1,1 +1,1 @@
-print("Session expired. Your last hour of work is now hearsay with a timestamp and no witnesses.")
+print("Session expired. For your convenience, your unsaved work has been moved to a better place: the past.")
